@@ -1,0 +1,8 @@
+{
+  "name": "Remix Agujero Negro",
+  "description": "Guía interactiva clara y completa para entender qué es un agujero negro sin conocimientos previos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
